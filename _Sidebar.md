@@ -1,0 +1,25 @@
+## 1 基础
+### [1.1 运行环境](https://github.com/lonesafe/roubsite/wiki/%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83)
+### [1.2 引入框架](https://github.com/lonesafe/roubsite/wiki/%E5%BC%95%E5%85%A5%E6%A1%86%E6%9E%B6)
+### [1.3 配置文件](https://github.com/lonesafe/roubsite/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
+## 2架构
+### 2.1 控制器（Action）
+#### [2.1.1 定义控制器（Action）](https://github.com/lonesafe/roubsite/wiki/%E5%AE%9A%E4%B9%89%E6%8E%A7%E5%88%B6%E5%99%A8%EF%BC%88Action%EF%BC%89)
+#### [2.1.2 访问路由（URL与Action类的对应关系）](https://github.com/lonesafe/roubsite/wiki/%E8%AE%BF%E9%97%AE%E8%B7%AF%E7%94%B1%EF%BC%88URL%E4%B8%8EAction%E7%B1%BB%E7%9A%84%E5%AF%B9%E5%BA%94%E5%85%B3%E7%B3%BB%EF%BC%89)
+#### [2.1.3 获取表单或url参数](https://github.com/lonesafe/roubsite/wiki/%E8%8E%B7%E5%8F%96%E8%A1%A8%E5%8D%95%E6%88%96url%E5%8F%82%E6%95%B0)
+#### [2.1.4 消息页面](https://github.com/lonesafe/roubsite/wiki/%E6%B6%88%E6%81%AF%E9%A1%B5%E9%9D%A2)
+#### [2.1.5 不使用模板直接返回字符串](https://github.com/lonesafe/roubsite/wiki/%E4%B8%8D%E4%BD%BF%E7%94%A8%E6%A8%A1%E6%9D%BF%E7%9B%B4%E6%8E%A5%E8%BF%94%E5%9B%9E%E5%AD%97%E7%AC%A6%E4%B8%B2)
+#### [2.1.6 前置操作（超有用）](https://github.com/lonesafe/roubsite/wiki/%E5%89%8D%E7%BD%AE%E6%93%8D%E4%BD%9C%EF%BC%88%E8%B6%85%E6%9C%89%E7%94%A8%EF%BC%89)
+### 2.2 视图
+#### [2.2.1 模板渲染](https://github.com/lonesafe/roubsite/wiki/%E6%A8%A1%E6%9D%BF%E6%B8%B2%E6%9F%93)
+#### [2.2.2 模板变量](https://github.com/lonesafe/roubsite/wiki/%E6%A8%A1%E6%9D%BF%E5%8F%98%E9%87%8F)
+#### [2.2.3 模板函数](https://github.com/lonesafe/roubsite/wiki/%E6%A8%A1%E6%9D%BF%E5%87%BD%E6%95%B0)
+#### [2.2.4 模板中包含其他模板](https://github.com/lonesafe/roubsite/wiki/%E6%A8%A1%E6%9D%BF%E4%B8%AD%E5%8C%85%E5%90%AB%E5%85%B6%E4%BB%96%E6%A8%A1%E6%9D%BF)
+#### [2.2.5 系统变量(\_\_WEBPATH\_\_)](https://github.com/lonesafe/roubsite/wiki/%E7%B3%BB%E7%BB%9F%E5%8F%98%E9%87%8F(__WEBPATH__))
+### 2.3 数据访问（Dao）
+#### [2.3.1 操作数据库（Dao）](https://github.com/lonesafe/roubsite/wiki/%E6%93%8D%E4%BD%9C%E6%95%B0%E6%8D%AE%E5%BA%93%EF%BC%88Dao%EF%BC%89)
+#### [2.3.2 事务控制](https://github.com/lonesafe/roubsite/wiki/%E4%BA%8B%E5%8A%A1%E6%8E%A7%E5%88%B6)
+#### [2.3.3 命名规范](https://github.com/lonesafe/roubsite/wiki/%E5%91%BD%E5%90%8D%E8%A7%84%E8%8C%83)
+#### [2.3.4 CURD操作](https://github.com/lonesafe/roubsite/wiki/CURD%E6%93%8D%E4%BD%9C)
+#### [2.3.5 BeanRecord](https://github.com/lonesafe/roubsite/wiki/BeanRecord)
+### [2.5 字段映射（Bean）](https://github.com/lonesafe/roubsite/wiki/%E5%AD%97%E6%AE%B5%E6%98%A0%E5%B0%84%EF%BC%88Bean%EF%BC%89)
