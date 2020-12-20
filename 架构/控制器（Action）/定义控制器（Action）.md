@@ -2,7 +2,7 @@ RoubSite控制器需要继承父类（com.roubsite.web.action.RSAction），继�
 Roubsite的控制器是一个类，而操作则是控制器类的一个公共(public)方法。
 下面就是一个典型的控制器类的定义：
 
-```
+```java
 public class IndexAction extends RSAction {  
 		 @Override  
 		 public void execute() throws Exception {  
@@ -13,7 +13,7 @@ public class IndexAction extends RSAction {
 当该类位于index模块下的action文件夹时，访问http://localhost/roubSite/index  后会使用Smarty解析index.html并返回至前端。
 控制器通常继承RSAction类或者其子类，例如：
 
-```
+```java
 import com.roubsite.web.action.RSAction;  
 public class LoginAction extends RSAction {  
     @Override  
@@ -37,7 +37,7 @@ http://localhost/roubSite/login/logout
 操作的方法必须为公开（Public）方法，否则会报错。
  **注意：定义控制器方法的时候，尽量避免和系统的保留方法相冲突（除非你非常明确自己在做什么），这些保留方法名包括但不限于：** 
 
-```
+```java
 display  
 $_G  
 $_P  

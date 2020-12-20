@@ -1,6 +1,6 @@
 BeanRecord是RoubSite框架亮点之一，通过BeanRecord可以抛弃sql，通过Bean对数据库进行增删改操作。示例：
 
-```
+```java
 public void doDemo() {  
 	RsUsers user = new RsUsers();//实例化一个bean  
 	user.setUserId(UuidUtils.getUuid());//利用工具类获取uuid然后set进实例化的user中  

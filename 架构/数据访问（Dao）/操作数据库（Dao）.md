@@ -22,7 +22,7 @@ public class UserDao extends EntityDao implements IUserDao {
 ```
 ## 1.3、在action中使用Dao
 action中采用注解方式实例化Dao接口后，可以直接调用接口中的方法。
-```
+```java
 @Dao(impl = UserDao.class, dataSource = "dataSource")  
 IUserDao userDao;  
 public void doGetUserInfo(){
@@ -34,7 +34,7 @@ public void doGetUserInfo(){
 # 2、手动获取Connection
 当使用注解的方式无法满足需要或不在action中使用数据库无法注入Dao的情况下，可以使用下面的方法获得数据库连接：
 
-```
+```java
 try {  
 	String dataSourceName = "数据源名称";  
 	RSConnection conn = new RSConnection(RSDataSourceHolder.getInstance().get().getDataSource(dataSourceName).getConnection());  

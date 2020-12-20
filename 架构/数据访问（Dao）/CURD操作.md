@@ -2,7 +2,7 @@ Dao是与数据库进行交互操作的类。
 Dao分为dao接口类和dao实现类。Dao接口类需要继承，需要继承IBaseCURD类；dao实现类需要继承EntityDao和实现该dao的接口类。
 EntityDao提供了数据库的基本操作接口，包括：
 
-```
+```java
 /** 
  
  * 根据bean删除数据 
