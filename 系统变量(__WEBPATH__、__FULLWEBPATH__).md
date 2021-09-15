@@ -8,5 +8,5 @@
 上面的代码在模板解析后分别输出(roubsite是我测试时使用的项目名)
 ```html
 <script src="/roubsite/static/common/js/roubSite.js"></script>
-<script src="http://127.0.0.1:/roubsite/static/common/js/roubSite.js"></script>
+<script src="http://127.0.0.1:8080/roubsite/static/common/js/roubSite.js"></script>
 ```
